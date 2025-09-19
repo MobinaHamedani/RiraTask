@@ -1,0 +1,15 @@
+C:\Users\Mobina\Desktop\MobinaHamedani\Linq.Service\bin\Debug\net8.0\Linq.Service.deps.json
+C:\Users\Mobina\Desktop\MobinaHamedani\Linq.Service\bin\Debug\net8.0\Linq.Service.dll
+C:\Users\Mobina\Desktop\MobinaHamedani\Linq.Service\bin\Debug\net8.0\Linq.Service.pdb
+C:\Users\Mobina\Desktop\MobinaHamedani\Linq.Service\bin\Debug\net8.0\Linq.Data.dll
+C:\Users\Mobina\Desktop\MobinaHamedani\Linq.Service\bin\Debug\net8.0\Linq.Data.pdb
+C:\Users\Mobina\Desktop\MobinaHamedani\Linq.Service\obj\Debug\net8.0\Linq.Service.csproj.AssemblyReference.cache
+C:\Users\Mobina\Desktop\MobinaHamedani\Linq.Service\obj\Debug\net8.0\Linq.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mobina\Desktop\MobinaHamedani\Linq.Service\obj\Debug\net8.0\Linq.Service.AssemblyInfoInputs.cache
+C:\Users\Mobina\Desktop\MobinaHamedani\Linq.Service\obj\Debug\net8.0\Linq.Service.AssemblyInfo.cs
+C:\Users\Mobina\Desktop\MobinaHamedani\Linq.Service\obj\Debug\net8.0\Linq.Service.csproj.CoreCompileInputs.cache
+C:\Users\Mobina\Desktop\MobinaHamedani\Linq.Service\obj\Debug\net8.0\Linq.Ser.61AA9B90.Up2Date
+C:\Users\Mobina\Desktop\MobinaHamedani\Linq.Service\obj\Debug\net8.0\Linq.Service.dll
+C:\Users\Mobina\Desktop\MobinaHamedani\Linq.Service\obj\Debug\net8.0\refint\Linq.Service.dll
+C:\Users\Mobina\Desktop\MobinaHamedani\Linq.Service\obj\Debug\net8.0\Linq.Service.pdb
+C:\Users\Mobina\Desktop\MobinaHamedani\Linq.Service\obj\Debug\net8.0\ref\Linq.Service.dll

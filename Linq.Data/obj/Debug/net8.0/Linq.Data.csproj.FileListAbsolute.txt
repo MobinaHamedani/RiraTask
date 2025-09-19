@@ -1,0 +1,11 @@
+C:\Users\Mobina\Desktop\MobinaHamedani\Linq.Data\bin\Debug\net8.0\Linq.Data.deps.json
+C:\Users\Mobina\Desktop\MobinaHamedani\Linq.Data\bin\Debug\net8.0\Linq.Data.dll
+C:\Users\Mobina\Desktop\MobinaHamedani\Linq.Data\bin\Debug\net8.0\Linq.Data.pdb
+C:\Users\Mobina\Desktop\MobinaHamedani\Linq.Data\obj\Debug\net8.0\Linq.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mobina\Desktop\MobinaHamedani\Linq.Data\obj\Debug\net8.0\Linq.Data.AssemblyInfoInputs.cache
+C:\Users\Mobina\Desktop\MobinaHamedani\Linq.Data\obj\Debug\net8.0\Linq.Data.AssemblyInfo.cs
+C:\Users\Mobina\Desktop\MobinaHamedani\Linq.Data\obj\Debug\net8.0\Linq.Data.csproj.CoreCompileInputs.cache
+C:\Users\Mobina\Desktop\MobinaHamedani\Linq.Data\obj\Debug\net8.0\Linq.Data.dll
+C:\Users\Mobina\Desktop\MobinaHamedani\Linq.Data\obj\Debug\net8.0\refint\Linq.Data.dll
+C:\Users\Mobina\Desktop\MobinaHamedani\Linq.Data\obj\Debug\net8.0\Linq.Data.pdb
+C:\Users\Mobina\Desktop\MobinaHamedani\Linq.Data\obj\Debug\net8.0\ref\Linq.Data.dll
